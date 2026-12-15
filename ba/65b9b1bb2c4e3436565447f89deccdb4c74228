@@ -1,0 +1,31 @@
+references/consolidate.md
+  s_9e1f04d08df0de::t_7083e2176e2783 3,9,18,20,24,31,50,53,56,66
+  s_9e1f04d08df0de::t_6f885b9f54a072 1-2,4-8,10-17,19,21-23,25-30,32-49,51-52,54-55,57-65,67
+references/audit.md
+  s_9e1f04d08df0de::t_c6acfd03b8959c 1-2,4-12,14-30,32-53
+  s_9e1f04d08df0de::t_7083e2176e2783 3,13,31
+SKILL.md
+  s_9e1f04d08df0de::t_ac2f8d3f46d58d 1-2,4-7,9-12,15-19,22-27,29-36
+  s_9e1f04d08df0de::t_7083e2176e2783 3,8,13-14,20-21,28,37
+.gitignore
+  s_9e1f04d08df0de::t_7083e2176e2783 1
+references/capture.md
+  s_9e1f04d08df0de::t_da37e0b70f06df 1-2,4-51,53-69
+  s_9e1f04d08df0de::t_7083e2176e2783 3,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ba65b9b1bb2c4e3436565447f89deccdb4c74228",
+  "prompts": {},
+  "sessions": {
+    "s_9e1f04d08df0de": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a27780-88cd-7434-99da-ed1989b2f96f",
+        "model": "deepseek-flash"
+      },
+      "human_author": "zhangziyuan <zhangziyuan@nsfocus.com>"
+    }
+  }
+}
