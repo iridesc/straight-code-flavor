@@ -1,0 +1,19 @@
+.gitignore
+  s_9e1f04d08df0de::t_a7707d558e88bd 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0a95af0f1db0867ee233546b6a89f79775feb9a5",
+  "prompts": {},
+  "sessions": {
+    "s_9e1f04d08df0de": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a27780-88cd-7434-99da-ed1989b2f96f",
+        "model": "deepseek-flash"
+      },
+      "human_author": "zhangziyuan <zhangziyuan@nsfocus.com>"
+    }
+  }
+}
